@@ -1,0 +1,46 @@
+{
+  "name": "mamba-legal-entity-resolver",
+  "displayName": "Legal Entity Resolver",
+  "version": "1.4.1",
+  "description": "MCP server for the Mamba Labs Legal Entity Resolver actor on Apify. Company domain in, the registered legal entity out: legal name, company number, jurisdiction, status, LEI and VAT number.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/legal-entity-resolver",
+  "repository": "https://github.com/mambalabsdev/mcp-legal-entity-resolver",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "kyb",
+    "legal-entity",
+    "apify",
+    "clay"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/legal-entity-resolver",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-legal-entity-resolver/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-legal-entity-resolver": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-legal-entity-resolver@1.4.1"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
