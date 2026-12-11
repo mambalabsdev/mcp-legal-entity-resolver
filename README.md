@@ -6,6 +6,8 @@
 
 MCP server for the Mamba Labs [Legal Entity Resolver](https://apify.com/mambalabs/legal-entity-resolver) actor on Apify.
 
+![Legal Entity Resolver output sample](docs/screenshots/legal-entity-resolver.png)
+
 Give it a company domain and it returns the registered legal entity behind it: legal name, company number, jurisdiction, status, registered address, incorporation date, LEI and VAT number. One flat row per domain, 34 fields, ready for Clay or a CRM.
 
 ## Install
