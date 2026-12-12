@@ -1,7 +1,7 @@
 {
   "name": "mamba-legal-entity-resolver",
   "displayName": "Legal Entity Resolver",
-  "version": "1.4.1",
+  "version": "1.4.3",
   "description": "MCP server for the Mamba Labs Legal Entity Resolver actor on Apify. Company domain in, the registered legal entity out: legal name, company number, jurisdiction, status, LEI and VAT number.",
   "author": {
     "name": "Mamba Labs",
@@ -36,7 +36,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-legal-entity-resolver@1.4.1"
+        "@mambalabsdev/mcp-legal-entity-resolver@1.4.3"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
